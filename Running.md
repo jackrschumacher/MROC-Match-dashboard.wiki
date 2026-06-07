@@ -6,6 +6,6 @@ To run the app:
 #Windows
 python app.py
 #Linux/Mac
-pyt
+python3 app.py
 ```
 
