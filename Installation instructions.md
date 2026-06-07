@@ -1,8 +1,8 @@
 # Installation
 
-## Flask installation
+## pip packages installation
 
-To set up this project, you must install flask. 
+To set up this project, you must install flask and the request package.
 
 Follow the [flask python installation instructions](https://flask.palletsprojects.com/en/stable/installation/#python-version) for your specific operating system.
 
@@ -14,7 +14,7 @@ Follow the [flask python installation instructions](https://flask.palletsproject
 > py -3 -m venv .venv
 # Activate the enviroment
 > .venv\Scripts\activate
-> pip install flask
+> python -m pip install flask requests
 ```
 
 ### Linux/MacOS installation
@@ -25,6 +25,6 @@ $ cd myproject
 $ python3 -m venv .venv
 # Activate the enviroment
 $ . .venv/bin/activate
-$ pip install Flask
+$ python3 -m pip install flask requests
 ```
 

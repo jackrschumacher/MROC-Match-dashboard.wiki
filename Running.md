@@ -1,8 +1,11 @@
 # Running
 
-Use `flash --app` or `python -m flask` to
+To run the app: 
 
 ```shell
-flask --app mroc-match-dashboard run
+#Windows
+python app.py
+#Linux/Mac
+pyt
 ```
 
