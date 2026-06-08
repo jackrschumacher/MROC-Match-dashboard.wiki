@@ -1,5 +1,3 @@
-# Endpoints
-
 ## Active match info
 
 `htttp:[device-ip]:5000/api/active_match.json`

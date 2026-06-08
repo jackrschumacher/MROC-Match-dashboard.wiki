@@ -1,5 +1,3 @@
-# Running
-
 To run the app: 
 
 ```shell

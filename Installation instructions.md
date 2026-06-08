@@ -1,5 +1,3 @@
-# Installation
-
 ## pip packages installation
 
 To set up this project, you must install flask and the request package.
