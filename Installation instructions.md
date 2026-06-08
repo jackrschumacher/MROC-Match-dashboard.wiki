@@ -14,7 +14,7 @@ Follow the [flask python installation instructions](https://flask.palletsproject
 > py -3 -m venv .venv
 # Activate the enviroment
 > .venv\Scripts\activate
-> python -m pip install flask requests
+> pip install -r requirements.txt
 ```
 
 ### Linux/MacOS installation
@@ -25,6 +25,6 @@ $ cd myproject
 $ python3 -m venv .venv
 # Activate the enviroment
 $ . .venv/bin/activate
-$ python3 -m pip install flask requests
+$ pip install -r requirements.txt
 ```
 
